@@ -1,0 +1,45 @@
+{
+  "name": "json-schema-diff",
+  "version": "1.0.0",
+  "description": "Schema comparison with breaking change detection and migration script generation",
+  "main": "src/index.js",
+  "bin": {
+    "json-schema-diff": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.js",
+    "lint:fix": "eslint src/**/*.js --fix"
+  },
+  "keywords": [
+    "json-schema",
+    "diff",
+    "migration",
+    "schema",
+    "validation",
+    "cli"
+  ],
+  "author": "AVA",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "deep-diff": "^1.0.1",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ava-avant-iconic/json-schema-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ava-avant-iconic/json-schema-diff/issues"
+  },
+  "homepage": "https://github.com/ava-avant-iconic/json-schema-diff#readme"
+}
